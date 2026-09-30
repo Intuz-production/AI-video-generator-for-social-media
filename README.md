@@ -124,7 +124,7 @@ Before you start, please ensure you have the following accounts and assets ready
 ### 5. Execute the Workflow
 
 - Click **Execute workflow** to kick off your automated video content factory.
-- <img width="497" height="345" alt="image" src="https://github.com/user-attachments/assets/9368928b-89fe-4016-aa22-515845eabf35" />
+  <img width="497" height="345" alt="image" src="https://github.com/user-attachments/assets/9368928b-89fe-4016-aa22-515845eabf35" />
 
 
 ## FAQ
