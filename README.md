@@ -109,6 +109,7 @@ Before you start, please ensure you have the following accounts and assets ready
 
 - Connect your Airtable account in the Airtable nodes.
 - Set up your Airtable base using the provided template or ensure your base has identical table and field names. Update the Base ID and Table IDs in the Airtable nodes.
+<img width="325" height="307" alt="image" src="https://github.com/user-attachments/assets/719a52e8-56e9-4a56-990d-0afe0d526617" />
 
 ### 3. Video Rendering Setup (Creatomate)
 
@@ -123,6 +124,8 @@ Before you start, please ensure you have the following accounts and assets ready
 ### 5. Execute the Workflow
 
 - Click **Execute workflow** to kick off your automated video content factory.
+- <img width="497" height="345" alt="image" src="https://github.com/user-attachments/assets/9368928b-89fe-4016-aa22-515845eabf35" />
+
 
 ## FAQ
 
